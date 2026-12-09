@@ -1,8 +1,18 @@
-/* Keep the original Robotarium frame at its natural landscape ratio. */
+/* Match the adjacent Humanoid cover's 427 × 306 frame. */
+.robotarium-cover {
+	aspect-ratio: 427 / 306;
+	overflow: hidden;
+	background: #e7e5e1;
+}
+
 .robotarium-cover img {
+	position: absolute;
+	top: 50%;
+	left: 50%;
 	display: block;
-	width: 100%;
+	width: calc(100% * 306 / 427);
 	height: auto;
+	transform: translate(-50%, -50%) rotate(90deg);
 }
 
 #nav .resume-nav {
@@ -71,10 +81,18 @@
 	margin-bottom: 1em;
 }
 
+#footer .contact-form a {
+	color: #9c1c3a;
+}
+
 .contact-form .contact-fields {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
 	gap: 1em;
+	margin-bottom: 1em;
+}
+
+.contact-form .contact-subject {
 	margin-bottom: 1em;
 }
 
