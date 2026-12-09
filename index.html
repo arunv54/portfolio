@@ -525,6 +525,22 @@
                             box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.25);
                         }
 
+                        .box .image.featured.robotarium-cover {
+                            aspect-ratio: 2 / 3;
+                            overflow: hidden;
+                        }
+
+                        .robotarium-cover img {
+                            position: absolute;
+                            top: 50%;
+                            left: 50%;
+                            width: 150%;
+                            height: 66.6667%;
+                            max-width: none;
+                            object-fit: cover;
+                            transform: translate(-50%, -50%) rotate(90deg);
+                        }
+
                         .projects-container .col-4 {
                             flex: 0 0 33.333333%;
                             max-width: 33.333333%;
@@ -568,10 +584,10 @@
                                     <div class="col-4 col-6-medium col-12-small"
                                         data-domain="all,Robotics &amp; Control">
                                         <section class="box">
-                                            <a class="image featured" href="https://arunv54.github.io/Decentralized-Coverage-and-Gas-Leak-Detection-with-Multi-Robot-System/">
+                                            <a class="image featured robotarium-cover" href="https://arunv54.github.io/Decentralized-Coverage-and-Gas-Leak-Detection-with-Multi-Robot-System/">
                                                 <img src="images/robotarium-gas-leak-cover.png"
                                                     width="1216" height="720" loading="lazy"
-                                                    alt="Overhead view of ten mobile robots in the Robotarium arena." />
+                                                    alt="Overhead view of multiple mobile robots in the Robotarium arena." />
                                             </a>
 
                                             <header>
@@ -580,7 +596,7 @@
                                             </header>
 
                                             <p>
-                                                Ten robots use local measurements and short-range communication to find
+                                                Multiple robots use local measurements and short-range communication to find
                                                 and estimate moving gas plumes while covering an arena. I evaluated the
                                                 controller in four simulation runs and on the Robotarium testbed.
                                             </p>
@@ -588,6 +604,7 @@
                                             <footer>
                                                 <ul class="actions">
                                                     <li><a class="button alt" href="https://arunv54.github.io/Decentralized-Coverage-and-Gas-Leak-Detection-with-Multi-Robot-System/">View project</a></li>
+                                                    <li><a class="button alt" href="https://arunv54.github.io/Decentralized-Coverage-and-Gas-Leak-Detection-with-Multi-Robot-System/docs/MAE6870_Final_Report_Venkatesan.pdf">Final report (PDF)</a></li>
                                                 </ul>
                                             </footer>
                                         </section>
